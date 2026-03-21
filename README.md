@@ -1,27 +1,22 @@
-# AngularClocks
+# Relojes-Angular
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 16.2.10.
+Autor: Jhonmar Morales
+Cedula: 31.607.934
+Fecha: Marzo 2026
 
-## Development server
+Descripción del Proyecto
+Relojes-Angular es una aplicación web desarrollada con el framework Angular que implementa 10 formas diferentes y creativas de visualizar el tiempo. Cada reloj muestra horas, minutos y segundos de manera única, demostrando conceptos de programación, lógica de tiempo y diseño de interfaz.
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+Este proyecto fue desarrollado como parte de mi formación académica, aplicando conocimientos de componentes, servicios, rutas y manejo del tiempo en Angular.
 
-## Code scaffolding
-
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
-
-## Build
-
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
-
-## Running unit tests
-
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
-
-## Running end-to-end tests
-
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
-
-## Further help
-
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+Relojes:
+1.Reloj Digital
+2.Reloj Analogico
+3.Reloj Binario
+4.Reloj Circular
+5.Reloj Textual
+6.Reloj Morse
+7.Reloj de Barras
+8.Reloj Romano
+9.Reloj de 7 Segmentos
+10.Reloj de Voz
